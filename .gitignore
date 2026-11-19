@@ -16,3 +16,6 @@ wheels/
 data/
 *.duckdb
 logs/
+
+# Demo files
+demos/
