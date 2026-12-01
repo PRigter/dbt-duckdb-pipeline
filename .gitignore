@@ -19,3 +19,6 @@ logs/
 
 # Demo files
 demos/
+
+# dbt generated files
+.user.yml
